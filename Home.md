@@ -18,7 +18,7 @@ https://github.com/github-changelog-generator/github-changelog-generator/edit/ma
 
 
 ## Документирование
-**Документирование кода с помощью XML-комментариев**
+**Документирование кода с помощью XML-комментариев**<br>
 https://docs.microsoft.com/ru-ru/dotnet/csharp/codedoc
 
 
