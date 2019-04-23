@@ -4,8 +4,8 @@ Welcome to the Network wiki!
 https://habr.com/ru/post/341166/
 
 ## Версионирование
-https://semver.org/lang/ru/
-Дополнительная документация
+https://semver.org/lang/ru<br>
+Дополнительная документация<br>
 https://habr.com/ru/post/267889/
 
 ## Журнал изменений
