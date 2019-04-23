@@ -5,9 +5,6 @@ https://habr.com/ru/post/341166/
 
 ## Версионирование
 https://semver.org/lang/ru<br>
-**Дополнительная документация:<br>**
-GitFlow и Semantic Versioning на каждый день<br>
-https://habr.com/ru/post/267889/
 
 ## Журнал изменений
 https://keepachangelog.com/ru/1.0.0/
