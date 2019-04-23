@@ -3,6 +3,9 @@ Welcome to the Network wiki!
 ## Как правильно оформить Open Source проект в github
 https://habr.com/ru/post/341166/
 
+## 15 советов по работе с Github
+https://itnan.ru/post.php?c=1&p=359246
+
 ## Версионирование
 https://semver.org/lang/ru<br>
 
