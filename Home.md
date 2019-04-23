@@ -12,6 +12,11 @@ https://habr.com/ru/post/267889/
 ## Журнал изменений
 https://keepachangelog.com/ru/1.0.0/
 
+## Документирование
+**Документирование кода с помощью XML-комментариев**
+https://docs.microsoft.com/ru-ru/dotnet/csharp/codedoc
+
+
 
 
 
