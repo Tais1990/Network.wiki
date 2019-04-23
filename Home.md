@@ -9,6 +9,11 @@ https://semver.org/lang/ru<br>
 ## Журнал изменений
 https://keepachangelog.com/ru/1.0.0/
 
+**Статьи с примерами**
+https://blog.popstas.ru/blog/2016/03/06/changelog-dot-md-generate-from-git-conventions/
+https://github.com/github-changelog-generator/github-changelog-generator/edit/master/CHANGELOG.md
+
+
 ## Документирование
 **Документирование кода с помощью XML-комментариев**
 https://docs.microsoft.com/ru-ru/dotnet/csharp/codedoc
