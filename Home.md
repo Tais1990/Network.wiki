@@ -1,12 +1,14 @@
 Welcome to the Network wiki!
 
-Как правильно оформить Open Source проект в github
+## Как правильно оформить Open Source проект в github
 https://habr.com/ru/post/341166/
 
-Версионирование
+## Версионирование
 https://semver.org/lang/ru/
+### Дополнительная документация
+https://habr.com/ru/post/267889/
 
-Журнал изменений
+## Журнал изменений
 https://keepachangelog.com/ru/1.0.0/
 
 
