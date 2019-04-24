@@ -28,8 +28,13 @@ https://docs.microsoft.com/ru-ru/dotnet/csharp/codedoc
 https://habr.com/ru/post/185444/
 
 ## TDD
+общий подход <br>
+https://habr.com/ru/post/82842/<br>
+***почитать дополнительно**<br>
+**Вопрос***: Как узнать какой код уже протестирован?<br>
+_Покрытие кода тестами можно проверить с помощью различных утилит. Для начала могу посоветовать PartCover._<br>
 
-(общий подход. пример для питона - unittest)
+(общий подход. пример для питона - unittest)<br>
 https://www.youtube.com/watch?v=ptssYZR4kus
 
 
