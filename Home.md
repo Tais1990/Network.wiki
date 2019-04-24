@@ -6,6 +6,9 @@ https://habr.com/ru/post/341166/
 ## 15 советов по работе с Github
 https://itnan.ru/post.php?c=1&p=359246
 
+## Введение в GitHub от разработчика
+https://techrocks.ru/2018/07/02/introduction-to-github/
+
 ## Версионирование
 https://semver.org/lang/ru<br>
 
