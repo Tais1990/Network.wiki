@@ -27,7 +27,10 @@ https://docs.microsoft.com/ru-ru/dotnet/csharp/codedoc
 ## Релизы
 https://habr.com/ru/post/185444/
 
+## TDD
 
+(общий подход. пример для питона - unittest)
+https://www.youtube.com/watch?v=ptssYZR4kus
 
 
 
