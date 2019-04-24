@@ -32,4 +32,7 @@ https://www.youtube.com/watch?v=ptssYZR4kus
 * MSTest (Если у вас уже есть Visual Studio Professional или Team System, есть встроенная модульная система тестирования, известная как MSTest.)
 * [xUnit.net](https://github.com/xunit/xunit) (Если вы ищете бесплатную инфраструктуру тестирования модулей с открытым исходным кодом, я бы порекомендовал xUnit.net)
 
+# Video
+https://www.youtube.com/watch?v=1CeMd3BzYzY<br>
+
 
