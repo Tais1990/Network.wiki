@@ -26,7 +26,11 @@ http://qaru.site/questions/190109/automated-unit-testing-why-what-which <br>
 Вы можете выполнять автоматические тесты всего приложения через такие интерфейсы, минуя только часть рендеринга GUI. Такие тесты называются подкожными испытаниями, но считаются интеграционными испытаниями, а не модульными тестами.<br>
 
 (общий подход. пример для питона - unittest)<br>
-https://www.youtube.com/watch?v=ptssYZR4kus
+https://www.youtube.com/watch?v=ptssYZR4kus<br>
+
+**Автоматизированное тестирование**<br>
+https://gist.github.com/codedokode/a455bde7d0748c0a351a<br>
+
 
 # Soft
 * MSTest (Если у вас уже есть Visual Studio Professional или Team System, есть встроенная модульная система тестирования, известная как MSTest.)
