@@ -9,3 +9,7 @@ dotnet restore<br>
 nuget restore<br>
 
 xUnitTest - зашло нормально для тестирования модели.<br>
+
+## Video
+https://www.youtube.com/watch?v=w2gb5yGsuIg<br>
+и всё, что дальше
