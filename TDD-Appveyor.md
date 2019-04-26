@@ -12,4 +12,5 @@ xUnitTest - зашло нормально для тестирования мод
 
 ## Video
 https://www.youtube.com/watch?v=w2gb5yGsuIg<br>
+https://www.youtube.com/watch?v=3zwmmpSTXx4<br>
 и всё, что дальше
