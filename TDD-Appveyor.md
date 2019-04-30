@@ -23,5 +23,6 @@ http://qaru.site/questions/159741/nuget-assembly-outside-lib-folder<br>
 nuget pack simple.csproj -IncludeReferencedProjects<br>
 _найти способ указать автора, версию, описание_<br>
 ## Непосредственная публикация<br>
-nuget push <name.nupkg> -ApiKey <ApiKey.> -Source https://ci.appveyor.com/nuget/.../api/v2/package
+nuget push <name.nupkg> -ApiKey <ApiKey.> -Source https://ci.appveyor.com/nuget/.../api/v2/package<br>
+_ artifact: /.*\.nupkg/_ - проверить как работать с этим фильтром
 
