@@ -1,6 +1,9 @@
 ## Как правильно оформить Open Source проект в github
 https://habr.com/ru/post/341166/
 
+## Пять советов тому кто публикует свой .Net проект на GitHub
+https://habr.com/ru/post/281244/
+
 ## 15 советов по работе с Github
 https://itnan.ru/post.php?c=1&p=359246
 
@@ -27,6 +30,10 @@ https://habr.com/ru/post/185444/
 
 ## TDD
 (см отдельную страницу)
+
+## Файлы <br>
+Поразбираться со страницей: <br>
+https://github.com/Tais1990/Network/community
 
 
 
