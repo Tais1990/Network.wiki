@@ -24,7 +24,10 @@ nuget pack simple.csproj -IncludeReferencedProjects<br>
 _найти способ указать автора, версию, описание_<br>
 ## Непосредственная публикация<br>
 nuget push <name.nupkg> -ApiKey <ApiKey.> -Source https://ci.appveyor.com/nuget/.../api/v2/package<br>
-_ artifact: /.*\.nupkg/_ - проверить как работать с этим фильтром
+_ artifact: /.*\.nupkg/_ - проверить как работать с этим фильтром<br>
+Сбор пакета по проекту<br>
+c:\WORK\Model\Network> c:\Users\tessa\.nuget\packages\nuget.exe\3.4.3\build\native\NuGet.exe pack 
+Network\Network.csproj -IncludeReferencedProjects<br>
 
 ## Дополнительная информация<br>
 Использование NuGet. Часть 3 – Создаем установочный пакет<br>
