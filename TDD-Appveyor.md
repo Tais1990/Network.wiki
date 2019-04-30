@@ -17,7 +17,7 @@ https://www.youtube.com/watch?v=3zwmmpSTXx4<br>
 
 # Автоматическа публикация в NuGet
 
-Сбор файла пакета в VS<br
+Сбор файла пакета в VS<br>
 http://qaru.site/questions/4544256/nuget-assembly-outside-lib-folder-aspnet-copy-or-move-the-file<br>
 http://qaru.site/questions/159741/nuget-assembly-outside-lib-folder<br>
 nuget pack simple.csproj -IncludeReferencedProjects<br>
