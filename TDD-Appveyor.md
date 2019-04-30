@@ -21,4 +21,7 @@ https://www.youtube.com/watch?v=3zwmmpSTXx4<br>
 http://qaru.site/questions/4544256/nuget-assembly-outside-lib-folder-aspnet-copy-or-move-the-file<br>
 http://qaru.site/questions/159741/nuget-assembly-outside-lib-folder<br>
 nuget pack simple.csproj -IncludeReferencedProjects<br>
-_найти способ указать автора, версию, описание_
+_найти способ указать автора, версию, описание_<br>
+## Непосредственная публикация<br>
+nuget push <name.nupkg> -ApiKey <Key> -Source https://ci.appveyor.com/nuget/.../api/v2/package
+
