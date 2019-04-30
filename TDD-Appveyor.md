@@ -26,3 +26,8 @@ _найти способ указать автора, версию, описан
 nuget push <name.nupkg> -ApiKey <ApiKey.> -Source https://ci.appveyor.com/nuget/.../api/v2/package<br>
 _ artifact: /.*\.nupkg/_ - проверить как работать с этим фильтром
 
+##Дополнительная информация
+Использование NuGet. Часть 3 – Создаем установочный пакет<br>
+https://andrey.moveax.ru/post/tools-nuget-part3-creating-package<br>
+
+
