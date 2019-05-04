@@ -1,1 +1,8 @@
-Welcome to the Network wiki!
+Работа с Pull Request<br>
+
+после мерджа<br>
+уже в master<br>
+1. изменение changelog<br>
+2. изменить файл пакета<br>
+3. добавить тег<br>
+4. собрать релиз<br>
